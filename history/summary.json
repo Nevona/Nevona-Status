@@ -83,17 +83,17 @@
     "url": "https://status.claude.com/api/v2/components/k8w3r06qmzrp.json",
     "icon": "https://icons.duckduckgo.com/ip3/status.claude.com.ico",
     "slug": "llm",
-    "status": "down",
-    "uptime": "99.26%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.32%",
-    "uptimeYear": "99.26%",
-    "time": 1137,
-    "timeDay": 234,
-    "timeWeek": 846,
-    "timeMonth": 616,
-    "timeYear": 1137,
+    "status": "up",
+    "uptime": "99.20%",
+    "uptimeDay": "96.02%",
+    "uptimeWeek": "99.43%",
+    "uptimeMonth": "99.19%",
+    "uptimeYear": "99.20%",
+    "time": 1129,
+    "timeDay": 241,
+    "timeWeek": 781,
+    "timeMonth": 609,
+    "timeYear": 1129,
     "dailyMinutesDown": {
       "2026-09-29": 123,
       "2026-10-01": 127,
@@ -111,7 +111,7 @@
       "2026-11-23": 13,
       "2026-11-24": 7,
       "2026-11-27": 7,
-      "2026-12-07": 0
+      "2026-12-07": 57
     }
   },
   {
