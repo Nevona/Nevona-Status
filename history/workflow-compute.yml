@@ -1,7 +1,7 @@
 url: https://status.modal.com/index.json
-status: up
+status: degraded
 code: 200
-responseTime: 803
-lastUpdated: 2026-12-08T23:06:53.367Z
+responseTime: 714
+lastUpdated: 2026-12-09T10:40:44.167Z
 startTime: 2026-09-28T09:13:14.966Z
 generator: Upptime <https://github.com/upptime/upptime>
