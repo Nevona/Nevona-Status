@@ -144,15 +144,15 @@
     "url": "https://status.modal.com/index.json",
     "icon": "https://icons.duckduckgo.com/ip3/status.modal.com.ico",
     "slug": "workflow-compute",
-    "status": "down",
-    "uptime": "99.81%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "99.92%",
-    "uptimeMonth": "99.89%",
-    "uptimeYear": "99.81%",
+    "status": "up",
+    "uptime": "99.80%",
+    "uptimeDay": "99.26%",
+    "uptimeWeek": "99.82%",
+    "uptimeMonth": "99.86%",
+    "uptimeYear": "99.80%",
     "time": 849,
-    "timeDay": 935,
-    "timeWeek": 806,
+    "timeDay": 885,
+    "timeWeek": 809,
     "timeMonth": 824,
     "timeYear": 849,
     "dailyMinutesDown": {
@@ -166,7 +166,7 @@
       "2026-12-09": 15,
       "2026-12-18": 14,
       "2026-12-23": 8,
-      "2026-12-27": 0
+      "2026-12-27": 11
     }
   },
   {
